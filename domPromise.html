@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Usuario</title>
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Consulta de Usuario</h1>
+        
+        <div class="search-box">
+            <input 
+                type="number" 
+                id="userId" 
+                placeholder="Ingrese ID del usuario (1-5)"
+                min="1"
+                max="5"
+            >
+            <button id="searchBtn">Buscar Perfil</button>
+        </div>
+        
+        <!-- Indicador de pasos -->
+        <div class="steps" id="steps">
+            <div class="step" id="step1">
+                <span class="step-icon">○</span>
+                <span>Usuario</span>
+            </div>
+            <div class="step" id="step2">
+                <span class="step-icon">○</span>
+                <span>Pedidos</span>
+            </div>
+            <div class="step" id="step3">
+                <span class="step-icon">○</span>
+                <span>Última compra</span>
+            </div>
+        </div>
+        
+        <!-- Estado de carga -->
+        <div id="loading" class="loading hidden">
+            ⏳ Cargando<span class="dots">...</span>
+        </div>
+        
+        <!-- Resultados -->
+        <div id="results"></div>
+        
+        <!-- Mensaje de error -->
+        <div id="error" class="error hidden"></div>
+    </div>
+
+    <script src="Render.js"></script>
+</body>
+</html>
